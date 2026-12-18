@@ -1,1 +1,554 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Solace — Nobody has to face everything alone. Official community, support resources and legal information.">
+<meta name="theme-color" content="#101018">
+<title>Solace | Official Website</title>
+
+<style>
+:root {
+    color-scheme: dark;
+    --background: #101018;
+    --panel: #191923;
+    --accent: #b6a0ef;
+    --text: #eceaf2;
+    --muted: #aaa8b8;
+    --border: #30303e;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 7%;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-brand {
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 6px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px 90px;
+    background: radial-gradient(
+        ellipse at top,
+        #302542,
+        #101018 75%
+    );
+}
+
+.brand {
+    font-size: clamp(48px, 10vw, 85px);
+    font-weight: bold;
+    letter-spacing: 15px;
+    color: var(--accent);
+    margin: 0;
+}
+
+.tagline {
+    font-size: 22px;
+    color: var(--text);
+    font-style: italic;
+}
+
+.description {
+    max-width: 650px;
+    margin: 25px auto;
+    color: var(--muted);
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #15111e;
+    font-weight: bold;
+    transition: transform .2s, background .2s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    background: #d0bfff;
+    text-decoration: none;
+}
+
+.button.secondary {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+section {
+    margin-bottom: 65px;
+}
+
+h2 {
+    font-size: 27px;
+    color: var(--accent);
+}
+
+.section-description {
+    color: var(--muted);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(250px, 1fr)
+    );
+    gap: 18px;
+}
+
+.card {
+    padding: 25px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--accent);
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.notice {
+    background: #242132;
+    border-left: 3px solid var(--accent);
+    padding: 22px;
+    border-radius: 6px;
+}
+
+.legal-link {
+    display: block;
+    padding: 25px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: border-color .2s;
+}
+
+.legal-link:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+}
+
+.legal-link h3 {
+    margin: 0 0 8px;
+}
+
+.legal-link p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer a {
+    margin: 0 8px;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    .brand {
+        letter-spacing: 9px;
+    }
+
+    .tagline {
+        font-size: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a class="nav-brand" href="index.html">SOLACE</a>
+
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#resources">Resources</a>
+        <a href="#legal">Legal</a>
+    </div>
+</nav>
+
+<header class="hero">
+
+    <h1 class="brand">SOLACE</h1>
+
+    <p class="tagline">
+        Nobody has to face everything alone.
+    </p>
+
+    <p class="description">
+        A peer-support community for ages 13–18,
+        built around understanding, connection,
+        mental well-being and personal growth.
+    </p>
+
+    <div class="buttons">
+        <a class="button"
+           href="https://discord.gg/zmqZNwFgR7">
+            Join Our Community
+        </a>
+
+        <a class="button secondary"
+           href="#resources">
+            Find Support
+        </a>
+    </div>
+
+</header>
+
+<main>
+
+<section id="about">
+
+    <h2>About Solace</h2>
+
+    <p>
+        Solace is a moderated peer-support community
+        dedicated to helping young people connect,
+        express themselves and find support.
+    </p>
+
+    <p>
+        Our mission is to encourage meaningful
+        conversations, mutual respect and a sense
+        of belonging.
+    </p>
+
+    <p>
+        Through our Discord application, users can
+        also access international support resources
+        without joining our official community.
+    </p>
+
+</section>
+
+<section id="features">
+
+    <h2>What We Offer</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Peer Support</h3>
+            <p>
+                Connect with others, share experiences
+                and participate in supportive discussions.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Venting</h3>
+            <p>
+                Express your thoughts and emotions
+                within moderated community spaces.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Anonymous Confessions</h3>
+            <p>
+                Submit confessions for staff review
+                and anonymous public publication.
+                Authorized reviewers can see your identity.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Support Tickets</h3>
+            <p>
+                Contact authorized staff regarding
+                support requests, reports, appeals
+                and safeguarding concerns.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>International Resources</h3>
+            <p>
+                Find crisis helpline directories
+                and selected support contact numbers
+                for countries around the world.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Community Safeguarding</h3>
+            <p>
+                Moderation, access restrictions,
+                reporting procedures and community
+                rules designed to reduce harmful conduct.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="resources">
+
+    <h2>Support Resources</h2>
+
+    <p class="section-description">
+        You do not need to join Solace to access
+        the following external resources.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>United States</h3>
+            <p>988 Suicide &amp; Crisis Lifeline</p>
+            <p>Call or text 988.</p>
+            <a href="https://988lifeline.org/">
+                Visit Official Website
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>Canada</h3>
+            <p>9-8-8 Suicide Crisis Helpline</p>
+            <p>Call or text 988.</p>
+            <a href="https://988.ca/">
+                Visit Official Website
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>International</h3>
+            <p>
+                Find available helplines and support
+                services in your country.
+            </p>
+            <a href="https://findahelpline.com/">
+                Find A Helpline
+            </a>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="safety">
+
+    <h2>Safety and Well-Being</h2>
+
+    <div class="notice">
+
+        <strong>Important Information</strong>
+
+        <p>
+            Solace is not a medical provider,
+            professional counseling service or
+            emergency response service.
+        </p>
+
+        <p>
+            Grooming, exploitation, harassment and
+            predatory conduct are strictly prohibited.
+            Community safety measures cannot eliminate
+            every risk associated with online interactions.
+        </p>
+
+        <p>
+            If you or another person is in immediate
+            danger, contact local emergency services.
+            Consider reaching out to a trusted adult
+            or qualified crisis support service.
+        </p>
+
+        <p>
+            Solace cannot guarantee confidentiality,
+            continuous staff availability or immediate
+            emergency intervention.
+        </p>
+
+        <a href="https://discord.com/safety">
+            Discord Safety Center
+        </a>
+
+    </div>
+
+</section>
+
+<section id="legal">
+
+    <h2>Legal Information</h2>
+
+    <p class="section-description">
+        Official policies governing the Solace
+        application and community.
+    </p>
+
+    <div class="grid">
+
+        <a class="legal-link" href="privacy.html">
+            <h3>Privacy Policy</h3>
+            <p>
+                Information collection, data storage,
+                retention, disclosure and privacy rights.
+            </p>
+        </a>
+
+        <a class="legal-link" href="terms.html">
+            <h3>Terms of Service</h3>
+            <p>
+                Eligibility, acceptable use, safeguarding,
+                moderation and limitations of liability.
+            </p>
+        </a>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact Solace</h2>
+
+    <p>
+        For general inquiries, privacy requests,
+        moderation appeals or safeguarding concerns,
+        contact authorized Solace administration
+        through our official Discord community.
+    </p>
+
+    <p>
+        Do not submit sensitive personal information
+        through public channels.
+    </p>
+
+    <a class="button"
+       href="https://discord.gg/zmqZNwFgR7">
+        Official Discord Community
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>
+        <strong>SOLACE</strong><br>
+        Nobody has to face everything alone.
+    </p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+    </p>
+
+    <p>
+        &copy; 2026 Solace. All rights reserved.
+    </p>
+
+    <p>
+        Solace is an independent community and is
+        not affiliated with or endorsed by Discord.
+    </p>
+
+</footer>
+
+</body>
+</html>
